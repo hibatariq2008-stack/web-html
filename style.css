@@ -1,0 +1,103 @@
+.container{
+    border: 1px solid black;
+    height: 627px;
+    width: 544px;
+margin-left: 387px;
+margin-top: 10px;
+}
+ .pic{
+    width: 218px;
+    height: 235px;
+    display: block;
+ }   
+.box{
+    background-color: rgb(37, 36, 36);
+    width: 217px;
+    height: 392px;
+}
+.p2{
+    text-transform: capitalize;
+    color: white;
+    padding: 3px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+*{
+    margin: 0px;
+    height: 0px;
+}
+.p3{
+    text-align: center;
+    text-transform: capitalize;
+    margin: 33px;
+    color: white;
+}
+.p4{
+    text-transform: capitalize;
+    color: white;
+    margin-top: 101px;
+    text-align: center;
+}
+li{
+    color: white;
+    text-transform: capitalize;
+    list-style-type: lower-roman;
+    margin-top: 35px;
+    margin-right: 10px;
+}
+.p5{
+    margin-left: 228px;
+    margin-top: 13px;
+    text-transform: capitalize;
+}
+.p6{
+    margin-top: 43px;
+    margin-left:228px ;
+    text-transform: capitalize;
+}
+.p7{
+    text-transform: capitalize;
+    margin-top: 132px;
+    margin-left: 225px;
+}
+.p8{
+    text-transform: capitalize;
+    margin-left: 227px;
+    margin-top: 56px;
+}
+.yes{
+    text-transform: capitalize;
+    margin-left: 227px;
+    margin-top: 36px;
+}
+.no{
+    text-transform: capitalize;
+    margin-left: 226px;
+    margin-top: 26px;
+}
+.p9{
+    text-transform: capitalize;
+    margin-left: 227px;
+    margin-top: 36px;
+}
+.yes1{
+    text-transform: capitalize;
+    margin-left: 395px;
+    margin-top: 133px;
+}
+  .sign {
+  width: 218px;
+  height: auto;
+  display: block;
+  margin-left: 333px;
+  margin-top:36px ;
+}
+
+
+
+
+
+
+
+
+
